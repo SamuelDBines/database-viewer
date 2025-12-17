@@ -1,0 +1,29 @@
+{
+  "name": "readPrimsa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "prisma.mjs",
+  "type": "module",
+  "bin": {
+    "readprisma": "./prisma.mjs"
+  },
+  "scripts": {
+    "check": "node prisma.mjs ../Civil-Government-PoC/applications/business-case-core/prisma/ > out.json",
+    "check2": "node prisma2.mjs ../Civil-Government-PoC/applications/business-case-core/prisma/ > out2.json",
+    "serve": "node server.mjs",
+    "global": "pnpm add -g ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.8.0",
+  "dependencies": {
+    "@loancrate/prisma-schema-parser": "^3.0.0",
+    "@prisma/internals": "^7.2.0",
+    "@prisma/schema-engine-wasm": "7.2.0-4.0c8ef2ce45c83248ab3df073180d5eda9e8be7a3",
+    "commander": "^14.0.2",
+    "fast-glob": "^3.3.3",
+    "polka": "^0.5.2",
+    "sirv": "^3.0.2"
+  }
+}
